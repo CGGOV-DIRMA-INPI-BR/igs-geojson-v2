@@ -1,7 +1,9 @@
 {
   "type": "FeatureCollection",
   "nome_ig": "Região Pedra São Thomé",
-  "municipios_lista": "luminarias;sao tome das letras",
+  "municipios_lista": "luminarias;sao thome das letras",
+  "correcoes": "sao thome das letras=3165206",
+  "municipios_nao_encontrados": [],
   "features": [
     {
       "type": "Feature",
@@ -1562,7 +1564,7 @@
       },
       "properties": {
         "codarea": "3165206",
-        "nome_municipio": "São Tomé das Letras",
+        "nome_municipio": "São Thomé das Letras",
         "codigo_ibge": 3165206
       }
     },
