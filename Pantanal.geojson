@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "nome_ig": "Pantanal",
-  "municipios_lista": "aquidauana;barao de melgaco;bodoquena;caceres;corumba;coxim;itiquira;ladario;lambari d'oeste;miranda;nossa senhora do livramento;pocone;porto murtinho;rio verde de mato grosso;santo antonio do leverger;sonora",
-  "correcoes": "santo antonio do leverger=5107800",
+  "municipios_lista": "aquidauana;barao de melgaco;bodoquena;caceres;corumba;coxim;itiquira;ladario;lambari d'oeste;miranda;nossa senhora do livramento;pocone;porto murtinho;rio verde de mato grosso;santo antonio de leverger;sonora",
+  "correcoes": "",
   "municipios_nao_encontrados": [],
   "features": [
     {
@@ -52760,7 +52760,7 @@
             ],
             [
               -55.3914,
-              -16.0
+              -16
             ],
             [
               -55.3925,
@@ -55227,7 +55227,7 @@
       },
       "properties": {
         "codarea": "5107800",
-        "nome_municipio": "Santo Antônio do Leverger",
+        "nome_municipio": "Santo Antônio de Leverger",
         "codigo_ibge": 5107800
       }
     },
@@ -68593,7 +68593,7 @@
             ],
             [
               -57.5966,
-              -19.0
+              -19
             ],
             [
               -57.5929,
@@ -68836,7 +68836,7 @@
             ],
             [
               -57.5966,
-              -19.0
+              -19
             ],
             [
               -57.6015,
@@ -78709,7 +78709,7 @@
               -17.6352
             ],
             [
-              -55.0,
+              -55,
               -17.6366
             ],
             [
@@ -96591,7 +96591,7 @@
               -19.6634
             ],
             [
-              -57.0,
+              -57,
               -19.6663
             ],
             [
@@ -103609,7 +103609,7 @@
               -17.6361
             ],
             [
-              -55.0,
+              -55,
               -17.6366
             ],
             [
@@ -118832,7 +118832,7 @@
               -19.6676
             ],
             [
-              -57.0,
+              -57,
               -19.6663
             ],
             [
